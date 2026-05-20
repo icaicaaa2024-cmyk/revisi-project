@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IcaCo — Aisha Zahra Tussyta</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Exo+2:ital,wght@0,300;0,400;0,700;0,900;1,300&display=swap" rel="stylesheet">
+</head>
+<body>
+
+
+
+
+<!-- NAVBAR -->
+<div class="stars" id="stars"></div>
+<nav>
+  <div class="logo">IcaCo<span class="logo-dot"></span></div>
+  <ul class="nav-links">
+    <li><a href="#Home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#Service">Service</a></li>
+    <li><a href="#Progres">Progress</a></li>
+    <li><a href="#Portofolio">Projects</a></li>
+  </ul>
+  </nav>
+
+
+<!-- HERO -->
+ <section id="Home" style="padding-top: 78px;"></section>
+<section class="hero">
+  <div class="hero-bg-glow"></div>
+  <div class="hero-bg-glow2"></div>
+
+  <!-- LEFT -->
+  <div class="hero-text">
+   
+    <p class="greeting ">Hi, I'm</p>
+    <h1 class="name">
+      <span class="name-hi">Aisha Zahra<br></span>
+      <span class="name-lo">Tussyta</span>
+    </h1>
+    <div class="divider"><div class="divider-runner"></div></div>
+    <p class="bio">
+     <strong>"A passionate Software Engineering student dedicated to learning programming, designing digital experiences, and developing creative applications. Always eager to explore new technologies and grow as a future software developer". </strong>
+    </p>
+    
+    <section id="hero">
+      <div class="btn-group"> 
+        <div class="btn-group"> 
+   <button class="btn btn-color" onclick="changeColor()">◈ Change Mode </button>
+  </div>
+   
+    </section>
+
+    <div class="stats">
+      <div><span class="stat-num">-1</span><span class="stat-label">Years Exp</span></div>
+      <div><span class="stat-num">5+</span><span class="stat-label">Projects</span></div>
+      <div><span class="stat-num">0+</span><span class="stat-label">Clients</span></div>
+    </div>
+  </div>
+
+  <!-- RIGHT: ROBOT -->
+  <div class="robot-wrap">
+    <div class="robot-glow-base"></div>
+    <div class="orbit o1"></div>
+    <div class="orbit o2"></div>
+    <div class="orbit o3"></div>
+
+    <div class="data-tag">
+      DEVELOPMENT WEBSITE // 09<br>
+      STATUS: ████████ ONLINE<br>
+      AI-CORE: ACTIVE<br>
+      NEURAL: SYNCHRONIZED<br>
+      ─────────────────<br>
+      MOOD: CREATIVE MODE
+    </div>
+
+    <!-- ROBOT SVG -->
+    <svg class="robot-svg" id="robotSvg" viewBox="0 0 300 440" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <!-- Body gradient -->
+        <linearGradient id="bodyG" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#0d2244"/>
+          <stop offset="100%" stop-color="#050e1e"/>
+        </linearGradient>
+        <linearGradient id="bodyG2" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0%" stop-color="#112046"/>
+          <stop offset="100%" stop-color="#040c1a"/>
+        </linearGradient>
+        <!-- Arm gradient -->
+        <linearGradient id="armG" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0%" stop-color="#07162c"/>
+          <stop offset="100%" stop-color="#0b1e3a"/>
+        </linearGradient>
+        <!-- Core -->
+        <radialGradient id="coreG" cx="50%" cy="40%" r="60%">
+          <stop offset="0%" stop-color="#00ffcc"/>
+          <stop offset="60%" stop-color="#009977"/>
+          <stop offset="100%" stop-color="#003322"/>
+        </radialGradient>
+        <!-- Eye socket depth -->
+        <radialGradient id="socketG" cx="50%" cy="50%" r="50%">
+          <stop offset="0%" stop-color="#020810"/>
+          <stop offset="100%" stop-color="#000305"/>
+        </radialGradient>
+        <!-- Eye iris base -->
+        <radialGradient id="irisG" cx="50%" cy="35%" r="65%">
+          <stop offset="0%" stop-color="#00e8ff"/>
+          <stop offset="35%" stop-color="#0066cc"/>
+          <stop offset="70%" stop-color="#001a44"/>
+          <stop offset="100%" stop-color="#000510"/>
+        </radialGradient>
+        <!-- Eye iris glow overlay -->
+        <radialGradient id="irisGlow" cx="50%" cy="30%" r="55%">
+          <stop offset="0%" stop-color="rgba(0,230,255,0.6)"/>
+          <stop offset="100%" stop-color="rgba(0,60,180,0)"/>
+        </radialGradient>
+        <!-- Pupil -->
+        <radialGradient id="pupilG" cx="40%" cy="35%" r="55%">
+          <stop offset="0%" stop-color="#000a14"/>
+          <stop offset="100%" stop-color="#000000"/>
+        </radialGradient>
+        <!-- Leg gradient -->
+        <linearGradient id="legG" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#0e2040"/>
+          <stop offset="100%" stop-color="#050d1c"/>
+        </linearGradient>
+        <!-- Glow filters -->
+        <filter id="glowS" x="-50%" y="-50%" width="200%" height="200%">
+          <feGaussianBlur stdDeviation="2.5" result="b"/>
+          <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+        <filter id="glowM" x="-80%" y="-80%" width="260%" height="260%">
+          <feGaussianBlur stdDeviation="5" result="b"/>
+          <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+        <filter id="glowL" x="-100%" y="-100%" width="300%" height="300%">
+          <feGaussianBlur stdDeviation="9" result="b"/>
+          <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+        <!-- Eye clip -->
+        <clipPath id="eyeClipL"><circle cx="101" cy="112" r="20"/></clipPath>
+        <clipPath id="eyeClipR"><circle cx="199" cy="112" r="20"/></clipPath>
+        <!-- Head clip for scan -->
+        <clipPath id="headClip"><rect x="56" y="44" width="188" height="100" rx="28"/></clipPath>
+      </defs>
+
+      <!-- ══ GROUND SHADOW ══ -->
+      <ellipse cx="150" cy="436" rx="76" ry="7" fill="rgba(0,200,255,0.09)"/>
+
+      <!-- ══ LEFT ARM ══ -->
+      <rect x="10" y="168" width="42" height="118" rx="18" fill="url(#armG)" stroke="#0a2848" stroke-width="1.5"/>
+      <rect x="16" y="188" width="30" height="3.5" rx="1.5" fill="#00c8ff" opacity=".28"/>
+      <rect x="16" y="198" width="22" height="2.5" rx="1" fill="#7b4fff" opacity=".22"/>
+      <rect x="16" y="207" width="28" height="2.5" rx="1" fill="#00c8ff" opacity=".18"/>
+      <rect x="16" y="216" width="18" height="2" rx="1" fill="#00ffb3" opacity=".15"/>
+      <!-- left elbow joint -->
+      <rect x="10" y="280" width="42" height="12" rx="5" fill="#060e1e" stroke="#0a2848" stroke-width="1"/>
+      <circle cx="31" cy="286" r="4" fill="#00c8ff" opacity=".3" filter="url(#glowS)"/>
+      <!-- left forearm -->
+      <rect x="12" y="290" width="38" height="56" rx="14" fill="#071420" stroke="#0a2848" stroke-width="1.2"/>
+      <!-- left claw fingers -->
+      <rect x="14" y="344" width="9" height="34" rx="4.5" fill="#060e1c" stroke="#00c8ff" stroke-width=".8" opacity=".75"/>
+      <rect x="26" y="348" width="9" height="30" rx="4.5" fill="#060e1c" stroke="#00c8ff" stroke-width=".8" opacity=".65"/>
+      <rect x="38" y="344" width="9" height="32" rx="4.5" fill="#060e1c" stroke="#7b4fff" stroke-width=".8" opacity=".7"/>
+      <!-- claw tips glow -->
+      <circle cx="18.5" cy="376" r="2.5" fill="#00c8ff" opacity=".6" filter="url(#glowS)"/>
+      <circle cx="30.5" cy="377" r="2.5" fill="#00c8ff" opacity=".5" filter="url(#glowS)"/>
+      <circle cx="42.5" cy="375" r="2.5" fill="#7b4fff" opacity=".6" filter="url(#glowS)"/>
+
+      <!-- ══ RIGHT ARM ══ -->
+      <rect x="248" y="168" width="42" height="118" rx="18" fill="url(#armG)" stroke="#0a2848" stroke-width="1.5"/>
+      <rect x="254" y="188" width="30" height="3.5" rx="1.5" fill="#00c8ff" opacity=".28"/>
+      <rect x="262" y="198" width="22" height="2.5" rx="1" fill="#7b4fff" opacity=".22"/>
+      <rect x="256" y="207" width="28" height="2.5" rx="1" fill="#00c8ff" opacity=".18"/>
+      <rect x="266" y="216" width="18" height="2" rx="1" fill="#00ffb3" opacity=".15"/>
+      <rect x="248" y="280" width="42" height="12" rx="5" fill="#060e1e" stroke="#0a2848" stroke-width="1"/>
+      <circle cx="269" cy="286" r="4" fill="#00c8ff" opacity=".3" filter="url(#glowS)"/>
+      <rect x="250" y="290" width="38" height="56" rx="14" fill="#071420" stroke="#0a2848" stroke-width="1.2"/>
+      <rect x="253" y="344" width="9" height="34" rx="4.5" fill="#060e1c" stroke="#00c8ff" stroke-width=".8" opacity=".75"/>
+      <rect x="265" y="348" width="9" height="30" rx="4.5" fill="#060e1c" stroke="#00c8ff" stroke-width=".8" opacity=".65"/>
+      <rect x="277" y="344" width="9" height="32" rx="4.5" fill="#060e1c" stroke="#7b4fff" stroke-width=".8" opacity=".7"/>
+      <circle cx="257.5" cy="376" r="2.5" fill="#00c8ff" opacity=".6" filter="url(#glowS)"/>
+      <circle cx="269.5" cy="377" r="2.5" fill="#00c8ff" opacity=".5" filter="url(#glowS)"/>
+      <circle cx="281.5" cy="375" r="2.5" fill="#7b4fff" opacity=".6" filter="url(#glowS)"/>
+
+      <!-- ══ TORSO ══ -->
+      <rect x="62" y="162" width="176" height="174" rx="24" fill="url(#bodyG)" stroke="#0c3060" stroke-width="1.5"/>
+      <!-- torso top edge light -->
+      <rect x="74" y="165" width="152" height="3" rx="1.5" fill="rgba(0,200,255,.18)"/>
+      <!-- shoulder joints -->
+      <circle cx="62" cy="186" r="18" fill="#061120" stroke="#0c3060" stroke-width="1.5"/>
+      <circle cx="62" cy="186" r="10" fill="#091a30" stroke="#00c8ff" stroke-width=".8" opacity=".6"/>
+      <circle cx="62" cy="186" r="4" fill="#00c8ff" opacity=".4" filter="url(#glowS)"/>
+      <circle cx="238" cy="186" r="18" fill="#061120" stroke="#0c3060" stroke-width="1.5"/>
+      <circle cx="238" cy="186" r="10" fill="#091a30" stroke="#00c8ff" stroke-width=".8" opacity=".6"/>
+      <circle cx="238" cy="186" r="4" fill="#00c8ff" opacity=".4" filter="url(#glowS)"/>
+      <!-- chest panel -->
+      <rect x="82" y="200" width="136" height="96" rx="12" fill="#040c1a" stroke="#0c2848" stroke-width="1"/>
+      <!-- chest lines left of core -->
+      <rect x="90" y="210" width="42" height="2.5" rx="1" fill="#00c8ff" opacity=".3"/>
+      <rect x="90" y="218" width="30" height="2" rx="1" fill="#7b4fff" opacity=".24"/>
+      <rect x="90" y="225" width="38" height="2" rx="1" fill="#00c8ff" opacity=".18"/>
+      <rect x="90" y="270" width="42" height="2.5" rx="1" fill="#00c8ff" opacity=".3"/>
+      <rect x="90" y="278" width="30" height="2" rx="1" fill="#7b4fff" opacity=".2"/>
+      <!-- chest lines right of core -->
+      <rect x="168" y="210" width="42" height="2.5" rx="1" fill="#00c8ff" opacity=".3"/>
+      <rect x="180" y="218" width="30" height="2" rx="1" fill="#7b4fff" opacity=".24"/>
+      <rect x="172" y="225" width="38" height="2" rx="1" fill="#00c8ff" opacity=".18"/>
+      <rect x="168" y="270" width="42" height="2.5" rx="1" fill="#00c8ff" opacity=".3"/>
+      <rect x="180" y="278" width="30" height="2" rx="1" fill="#7b4fff" opacity=".2"/>
+      <!-- CORE ORB -->
+      <circle cx="150" cy="248" r="28" fill="#040c18" stroke="#006688" stroke-width="1.5"/>
+      <circle cx="150" cy="248" r="22" fill="url(#coreG)" filter="url(#glowM)">
+        <animate attributeName="r" values="21;24;21" dur="2.8s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values=".85;1;.85" dur="2.8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="150" cy="248" r="12" fill="#00ffcc" opacity=".75" filter="url(#glowL)">
+        <animate attributeName="opacity" values=".55;.9;.55" dur="2s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="10;13;10" dur="2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="150" cy="248" r="5" fill="#fff" opacity=".9"/>
+      <!-- hex rings around core -->
+      <circle cx="150" cy="248" r="30" fill="none" stroke="#00c8ff" stroke-width=".5" stroke-dasharray="4 6" opacity=".35">
+        <animateTransform attributeName="transform" type="rotate" from="0 150 248" to="360 150 248" dur="8s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="150" cy="248" r="34" fill="none" stroke="#7b4fff" stroke-width=".5" stroke-dasharray="3 8" opacity=".25">
+        <animateTransform attributeName="transform" type="rotate" from="360 150 248" to="0 150 248" dur="12s" repeatCount="indefinite"/>
+      </circle>
+
+      <!-- ══ NECK ══ -->
+      <rect x="124" y="144" width="52" height="22" rx="9" fill="#070f20" stroke="#0a2848" stroke-width="1"/>
+      <rect x="132" y="149" width="14" height="12" rx="3.5" fill="#0a1e38" stroke="#00c8ff" stroke-width=".8" opacity=".55"/>
+      <rect x="150" y="149" width="14" height="12" rx="3.5" fill="#0a1e38" stroke="#7b4fff" stroke-width=".8" opacity=".55"/>
+      <!-- neck bolts -->
+      <circle cx="126" cy="155" r="3" fill="#071622" stroke="#00c8ff" stroke-width=".6" opacity=".5"/>
+      <circle cx="174" cy="155" r="3" fill="#071622" stroke="#00c8ff" stroke-width=".6" opacity=".5"/>
+
+      <!-- ══ HEAD ══ -->
+      <rect x="56" y="44" width="188" height="104" rx="28" fill="url(#bodyG2)" stroke="#0e3468" stroke-width="1.5"/>
+      <!-- head top bevel -->
+      <rect x="76" y="47" width="148" height="5" rx="2.5" fill="rgba(0,200,255,.1)"/>
+      <!-- ear vents left -->
+      <rect x="58" y="82" width="10" height="3" rx="1.5" fill="#00c8ff" opacity=".4"/>
+      <rect x="58" y="90" width="10" height="3" rx="1.5" fill="#00c8ff" opacity=".3"/>
+      <rect x="58" y="98" width="10" height="3" rx="1.5" fill="#7b4fff" opacity=".25"/>
+      <!-- ear vents right -->
+      <rect x="232" y="82" width="10" height="3" rx="1.5" fill="#00c8ff" opacity=".4"/>
+      <rect x="232" y="90" width="10" height="3" rx="1.5" fill="#00c8ff" opacity=".3"/>
+      <rect x="232" y="98" width="10" height="3" rx="1.5" fill="#7b4fff" opacity=".25"/>
+
+      <!-- ══ ANTENNA ══ -->
+      <rect x="143" y="24" width="14" height="26" rx="5" fill="#071420" stroke="#0a2848" stroke-width="1"/>
+      <rect x="139" y="18" width="22" height="10" rx="4" fill="#071420" stroke="#0a2848" stroke-width="1"/>
+      <!-- antenna tip glow -->
+      <circle cx="150" cy="14" r="9" fill="#00c8ff" opacity=".15" filter="url(#glowL)">
+        <animate attributeName="opacity" values=".1;.3;.1" dur="1.2s" repeatCount="indefinite"/>
+        <animate attributeName="r" values="8;12;8" dur="1.2s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="150" cy="14" r="6" fill="#00c8ff" filter="url(#glowM)">
+        <animate attributeName="opacity" values=".7;1;.7" dur="1.2s" repeatCount="indefinite"/>
+      </circle> 
+      <circle cx="150" cy="14" r="3" fill="#ffffff" opacity=".95"/>
+
+      <!-- ══ EYES — ULTRA DETAILED ══ -->
+      <!-- LEFT EYE -->
+      <!-- outer ring chrome -->
+      <circle cx="101" cy="112" r="26" fill="#040c18" stroke="#0e2a44" stroke-width="2"/>
+      <!-- mid ring tech -->
+      <circle cx="101" cy="112" r="23" fill="none" stroke="#001833" stroke-width="1.2"/>
+      <!-- socket depth -->
+      <circle cx="101" cy="112" r="20" fill="url(#socketG)"/>
+      <!-- iris base -->
+      <circle cx="101" cy="112" r="18" fill="url(#irisG)"/>
+      <!-- iris texture: hex segments (6 petals) -->
+      <g clip-path="url(#eyeClipL)" opacity=".55">
+        <polygon points="101,94 108,105 101,116 94,105" fill="none" stroke="#00e8ff" stroke-width=".7"/>
+        <polygon points="101,98 106,107 101,116 96,107" fill="rgba(0,200,255,0.08)"/>
+        <line x1="101" y1="94" x2="101" y2="130" stroke="#00c8ff" stroke-width=".4" opacity=".4"/>
+        <line x1="90" y1="100" x2="112" y2="124" stroke="#00c8ff" stroke-width=".4" opacity=".4"/>
+        <line x1="112" y1="100" x2="90" y2="124" stroke="#00c8ff" stroke-width=".4" opacity=".4"/>
+        <!-- concentric circles inside iris -->
+        <circle cx="101" cy="112" r="14" fill="none" stroke="#00aacc" stroke-width=".5" opacity=".5"/>
+        <circle cx="101" cy="112" r="10" fill="none" stroke="#0088bb" stroke-width=".4" opacity=".4"/>
+        <!-- scan arc -->
+        <path d="M87,112 A14,14 0 0,1 101,98" fill="none" stroke="#00ffee" stroke-width="1.2" stroke-linecap="round" opacity=".7">
+          <animateTransform attributeName="transform" type="rotate" from="0 101 112" to="360 101 112" dur="3s" repeatCount="indefinite"/>
+        </path>
+      </g>
+      <!-- iris glow overlay -->
+      <circle cx="101" cy="112" r="18" fill="url(#irisGlow)" opacity=".7"/>
+      <!-- pupil -->
+      <circle id="pupilL" cx="101" cy="112" r="8" fill="url(#pupilG)"/>
+      <!-- pupil inner dot -->
+      <circle id="pupilLinner" cx="101" cy="112" r="3.5" fill="#000"/>
+      <!-- pupil ring -->
+      <circle id="pupilLring" cx="101" cy="112" r="7" fill="none" stroke="#001020" stroke-width="1.2"/>
+      <!-- main specular shine (top-left) -->
+      <ellipse cx="95" cy="105" rx="5" ry="3.5" fill="#ffffff" opacity=".88" transform="rotate(-25 95 105)"/>
+      <!-- secondary tiny shine -->
+      <circle cx="108" cy="118" r="1.8" fill="#ffffff" opacity=".45"/>
+      <!-- tertiary micro shine -->
+      <circle cx="106" cy="106" r="1.1" fill="#aaeeff" opacity=".5"/>
+      <!-- iris edge ring glow -->
+      <circle cx="101" cy="112" r="18" fill="none" stroke="#00c8ff" stroke-width="1.2" opacity=".5" filter="url(#glowS)"/>
+      <!-- outer rim spark -->
+      <circle cx="101" cy="112" r="22" fill="none" stroke="#00c8ff" stroke-width=".6" stroke-dasharray="2 8" opacity=".4">
+        <animateTransform attributeName="transform" type="rotate" from="0 101 112" to="360 101 112" dur="6s" repeatCount="indefinite"/>
+      </circle>
+      <!-- eyelid top -->
+      <path d="M77,112 Q101,92 125,112" fill="#040c18" opacity=".0"/>
+      <!-- chrome bezel top -->
+      <path d="M79,106 Q101,95 123,106" fill="none" stroke="#1a4070" stroke-width="1.5" stroke-linecap="round"/>
+      <!-- chrome bezel bottom -->
+      <path d="M80,118 Q101,129 122,118" fill="none" stroke="#0a2040" stroke-width="1" stroke-linecap="round" opacity=".6"/>
+
+      <!-- RIGHT EYE (mirror) -->
+      <circle cx="199" cy="112" r="26" fill="#040c18" stroke="#0e2a44" stroke-width="2"/>
+      <circle cx="199" cy="112" r="23" fill="none" stroke="#001833" stroke-width="1.2"/>
+      <circle cx="199" cy="112" r="20" fill="url(#socketG)"/>
+      <circle cx="199" cy="112" r="18" fill="url(#irisG)"/>
+      <g clip-path="url(#eyeClipR)" opacity=".55">
+        <polygon points="199,94 206,105 199,116 192,105" fill="none" stroke="#00e8ff" stroke-width=".7"/>
+        <polygon points="199,98 204,107 199,116 194,107" fill="rgba(0,200,255,0.08)"/>
+        <line x1="199" y1="94" x2="199" y2="130" stroke="#00c8ff" stroke-width=".4" opacity=".4"/>
+        <line x1="188" y1="100" x2="210" y2="124" stroke="#00c8ff" stroke-width=".4" opacity=".4"/>
+        <line x1="210" y1="100" x2="188" y2="124" stroke="#00c8ff" stroke-width=".4" opacity=".4"/>
+        <circle cx="199" cy="112" r="14" fill="none" stroke="#00aacc" stroke-width=".5" opacity=".5"/>
+        <circle cx="199" cy="112" r="10" fill="none" stroke="#0088bb" stroke-width=".4" opacity=".4"/>
+        <path d="M185,112 A14,14 0 0,1 199,98" fill="none" stroke="#00ffee" stroke-width="1.2" stroke-linecap="round" opacity=".7">
+          <animateTransform attributeName="transform" type="rotate" from="0 199 112" to="360 199 112" dur="3s" repeatCount="indefinite"/>
+        </path>
+      </g>
+      <circle cx="199" cy="112" r="18" fill="url(#irisGlow)" opacity=".7"/>
+      <circle id="pupilR" cx="199" cy="112" r="8" fill="url(#pupilG)"/>
+      <circle id="pupilRinner" cx="199" cy="112" r="3.5" fill="#000"/>
+      <circle id="pupilRring" cx="199" cy="112" r="7" fill="none" stroke="#001020" stroke-width="1.2"/>
+      <ellipse cx="193" cy="105" rx="5" ry="3.5" fill="#ffffff" opacity=".88" transform="rotate(-25 193 105)"/>
+      <circle cx="206" cy="118" r="1.8" fill="#ffffff" opacity=".45"/>
+      <circle cx="204" cy="106" r="1.1" fill="#aaeeff" opacity=".5"/>
+      <circle cx="199" cy="112" r="18" fill="none" stroke="#00c8ff" stroke-width="1.2" opacity=".5" filter="url(#glowS)"/>
+      <circle cx="199" cy="112" r="22" fill="none" stroke="#00c8ff" stroke-width=".6" stroke-dasharray="2 8" opacity=".4">
+        <animateTransform attributeName="transform" type="rotate" from="0 199 112" to="360 199 112" dur="6s" repeatCount="indefinite"/>
+      </circle>
+      <path d="M177,106 Q199,95 221,106" fill="none" stroke="#1a4070" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M178,118 Q199,129 220,118" fill="none" stroke="#0a2040" stroke-width="1" stroke-linecap="round" opacity=".6"/>
+
+      <!-- BLINK OVERLAY (both eyes, animated) -->
+      <rect id="blinkL" x="77" y="93" width="48" height="0" rx="4" fill="#040c18"/>
+      <rect id="blinkR" x="175" y="93" width="48" height="0" rx="4" fill="#040c18"/>
+
+      <!-- ══ MOUTH GRILLE ══ -->
+      <rect x="112" y="132" width="76" height="14" rx="7" fill="#030a14" stroke="#0a2040" stroke-width="1"/>
+      <rect x="118" y="136" width="10" height="6" rx="2.5" fill="#00c8ff" opacity=".55">
+        <animate attributeName="opacity" values=".4;.7;.4" dur="1.8s" begin="0s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="132" y="136" width="10" height="6" rx="2.5" fill="#00c8ff" opacity=".45">
+        <animate attributeName="opacity" values=".4;.7;.4" dur="1.8s" begin=".3s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="146" y="136" width="10" height="6" rx="2.5" fill="#00c8ff" opacity=".6">
+        <animate attributeName="opacity" values=".5;.9;.5" dur="1.8s" begin=".1s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="160" y="136" width="10" height="6" rx="2.5" fill="#00c8ff" opacity=".45">
+        <animate attributeName="opacity" values=".4;.7;.4" dur="1.8s" begin=".4s" repeatCount="indefinite"/>
+      </rect>
+      <rect x="174" y="136" width="10" height="6" rx="2.5" fill="#7b4fff" opacity=".55">
+        <animate attributeName="opacity" values=".4;.7;.4" dur="1.8s" begin=".2s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- ══ WAIST ══ -->
+      <rect x="84" y="332" width="132" height="26" rx="11" fill="#060e1c" stroke="#0a2848" stroke-width="1.2"/>
+      <rect x="94" y="337" width="36" height="12" rx="5" fill="#0a1c36" stroke="#00c8ff" stroke-width=".7" opacity=".5"/>
+      <circle cx="150" cy="345" r="7" fill="#00c8ff" opacity=".35" filter="url(#glowS)"/>
+      <circle cx="150" cy="345" r="3" fill="#00c8ff" opacity=".7"/>
+      <rect x="170" y="337" width="36" height="12" rx="5" fill="#0a1c36" stroke="#7b4fff" stroke-width=".7" opacity=".5"/>
+
+      <!-- ══ LEFT LEG ══ -->
+      <rect x="86" y="354" width="54" height="72" rx="16" fill="url(#legG)" stroke="#0c3060" stroke-width="1.2"/>
+      <rect x="94" y="368" width="38" height="3" rx="1.5" fill="#00c8ff" opacity=".22"/>
+      <rect x="94" y="376" width="28" height="2.5" rx="1" fill="#7b4fff" opacity=".18"/>
+      <rect x="94" y="383" width="34" height="2" rx="1" fill="#00ffb3" opacity=".14"/>
+      <!-- left knee -->
+      <rect x="86" y="420" width="54" height="12" rx="5" fill="#060e1c" stroke="#0a2848" stroke-width="1"/>
+      <circle cx="113" cy="426" r="4.5" fill="#00c8ff" opacity=".3" filter="url(#glowS)"/>
+      <!-- left foot -->
+      <rect x="80" y="430" width="66" height="24" rx="11" fill="#060e1c" stroke="#0a2848" stroke-width="1.2"/>
+      <rect x="86" y="436" width="16" height="10" rx="4" fill="#0a1c36" stroke="#00c8ff" stroke-width=".7" opacity=".5"/>
+      <circle cx="118" cy="441" r="3" fill="#00c8ff" opacity=".35"/>
+
+      <!-- ══ RIGHT LEG ══ -->
+      <rect x="160" y="354" width="54" height="72" rx="16" fill="url(#legG)" stroke="#0c3060" stroke-width="1.2"/>
+      <rect x="168" y="368" width="38" height="3" rx="1.5" fill="#00c8ff" opacity=".22"/>
+      <rect x="178" y="376" width="28" height="2.5" rx="1" fill="#7b4fff" opacity=".18"/>
+      <rect x="172" y="383" width="34" height="2" rx="1" fill="#00ffb3" opacity=".14"/>
+      <rect x="160" y="420" width="54" height="12" rx="5" fill="#060e1c" stroke="#0a2848" stroke-width="1"/>
+      <circle cx="187" cy="426" r="4.5" fill="#00c8ff" opacity=".3" filter="url(#glowS)"/>
+      <rect x="154" y="430" width="66" height="24" rx="11" fill="#060e1c" stroke="#0a2848" stroke-width="1.2"/>
+      <rect x="198" y="436" width="16" height="10" rx="4" fill="#0a1c36" stroke="#7b4fff" stroke-width=".7" opacity=".5"/>
+      <circle cx="182" cy="441" r="3" fill="#7b4fff" opacity=".4"/>
+    </svg>
+    <div class="scan-wrap"><div class="scan-bar"></div></div>
+  </div>
+</section>
+</br>
+</section>
+
+
+<!--ANIMASI-->
+<div class="bg-3d">
+  <div class="grid"></div>
+  <div class="grow"></div>
+</div>
+
+
+<!--ABOUT US-->
+<section id="about">
+<section class="about">
+  <div class="about-left">
+    <div class="holo-circle"></div>
+    <img src="image/ICA-removebg-previe-removebg-preview.png" alt="profile">
+  </div>
+
+  <div class="about-right">
+    <p class="tag">GET TO KNOW ME</p>
+    <h1>ABOUT <span>ME</span></h1>
+
+    <p>
+      Hello! My name is <b>Aisha zahra tussyta</b> and I am a student from RPL (Software Engineering).
+      I am interested in technology, web design, and programming. I enjoy learning how to create websites and simple applications using HTML, CSS, JavaScript, and Bootstrap.
+      As a beginner software engineering student, I am still improving my skills and learning new things every day. I like exploring creative ideas and turning them into useful digital projects.
+      I am passionate about becoming a professional developer in the future and building modern, responsive, and user-friendly websites. I always try to learn, practice, and grow step by step.
+    </p>
+
+    
+    <div class="btns">
+      <a href="recount.html" class="btn primary">Recount Text</a>
+      <a href="contact.html" class="btn outline">Contact Me</a>
+    </div>
+
+  </div>
+</section>
+</section>
+
+
+
+<!--SERVICE-->
+<section id="Service"></section>
+<section class="hero">
+
+
+  <div class="energy"></div>
+
+  <div class="content">
+    <h1>OUR <span>SERVICE</span></h1>
+    <p>Turning ideas into creative digital solutions with clean design and smart development.</p>
+
+    <div class="cards">
+      <div class="card">
+        <h2>Basic Coding</h2>
+        <p>Creating the basic of website.</p>
+        <ul>
+          <li>HTML & CSS.</li>
+          <li>Basic JavaScipt.</li>
+          <li>Simple project.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>UI/UX Learning</h2>
+        <p>Interactive & futuristic design</p>
+        <ul>
+          <li>Basic UI Design.</li>
+          <li>Simple Layout.</li>
+          <li>Beginner Prototype.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Software Practice</h2>
+        <p>Practicing software development.</p>
+        <ul>
+          <li>Problem Solving</li>
+          <li>Team project.</li>
+          <li>Sistem Practice.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+
+<!--EXPERIENCE-->
+<section id="Progres">
+<div class="ui-wrap">
+  <h1 class="ui-title">MY SKILLS & EXPERIENCE</h1>
+
+  <div class="ui-row html">
+    <div class="ui-left">
+      <img src="image/html2.jpg" alt="HTML">
+
+      <div>
+        <h3>HTML</h3>
+        <p>8+ months</p>
+      </div>
+    </div>
+
+    <div class="ui-bar">
+       <div class="ui-fill" data-p="85"></div>
+    </div>
+
+    <div class="ui-percent">80%</div>
+  </div>
+
+  <div class="ui-row css">
+    <div class="ui-left">
+      <img src="image/css.jpeg" alt="HTML">
+      <div>
+        <h3>CSS</h3>
+        <p>8+ months</p>
+      </div>
+    </div>
+
+    <div class="ui-bar">
+     <div class="ui-fill" data-p="70"></div>
+    </div>
+
+    <div class="ui-percent">70%</div>
+  </div>
+
+  <div class="ui-row js">
+    <div class="ui-left">
+      <img src="image/js2.webp" alt="HTML">
+      <div>
+        <h3>JavaScript</h3>
+        <p>6+ months</p>
+      </div>
+    </div>
+
+    <div class="ui-bar">
+     <div class="ui-fill" data-p="45"></div>
+    </div>
+
+    <div class="ui-percent">45%</div>
+  </div>
+
+
+  <div class="ui-row tailwind">
+    <div class="ui-left">
+      <img src="image/t.jpeg" alt="HTML">
+      <div>
+        <h3>Tailwind</h3>
+        <p>2+ months</p>
+      </div>
+    </div>
+
+    <div class="ui-bar">
+      <div class="ui-fill" data-p="70"></div>
+    </div>
+
+    <div class="ui-percent">70%</div>
+  </div>
+
+  <div class="ui-row bootstrap">
+    <div class="ui-left">
+      <img src="image/BOT.jpg" alt="HTML">
+      <div>
+        <h3>Bootstrap</h3>
+        <p>5+ months</p>
+      </div>
+    </div>
+
+    <div class="ui-bar">
+      <div class="ui-fill" data-p="60"></div>
+    </div>
+
+    <div class="ui-percent">60%</div>
+  </div>
+</div>
+</section>
+</br>
+
+
+<!-- PROJECT -->
+<section id="Portofolio">
+<div class="px-wrap">
+ 
+  <h1 class="px-title">MY PROJECTS</h1>
+  <p>Here are some of the projects I have built, showcasing
+  my skills in web development and design</p>
+ 
+  <div class="px-carousel-wrapper">
+ 
+    <button class="px-arrow px-arrow-left" id="arrowLeft" onclick="slideCarousel(-1)">&#8592;</button>
+ 
+    <div class="px-carousel" id="pxCarousel">
+      <div class="px-track">
+ 
+        <div class="px-item">
+          <div class="px-img"><img src="image/project.jpeg" alt="Recycling Waste"></div>
+          <div class="px-info">
+            <h3>Recycling Waste</h3>
+            <p>"Turning Waste into Valuable Items".</p>
+            <button class="btn" onclick="openFrame('https://icaicaaa2024-cmyk.github.io/project-sem-1/')">Read More</button>
+          </div>
+        </div>
+ 
+        <div class="px-item">
+          <div class="px-img"><img src="image/project (1).jpeg" alt="Website Sekolah"></div>
+          <div class="px-info">
+            <h3>Website Sekolah</h3>
+            <p>"My School" Website Creation.</p>
+            <button class="btn" onclick="openFrame('https://icaicaaa2024-cmyk.github.io/tugas-ddp-bootsrap/')">Read More</button>
+          </div>
+        </div>
+ 
+        <div class="px-item">
+          <div class="px-img"><img src="image/project (4).jpeg" alt="Environment"></div>
+          <div class="px-info">
+            <h3>Evironment / Lingkungan</h3>
+            <p>"The third project is creating about evironment."</p>
+            <button class="btn" onclick="openFrame('https://icaicaaa2024-cmyk.github.io/tugas3.evironment/')">Read More</button>
+          </div>
+        </div>
+ 
+        <div class="px-item">
+          <div class="px-img"><img src="image/project (3).jpeg" alt="Skincare"></div>
+          <div class="px-info">
+            <h3>Skincare</h3>
+            <p>"The fourth assignment is about skincare products".</p>
+            <button class="btn" onclick="openFrame('https://icaicaaa2024-cmyk.github.io/tugas4/')">Read More</button>
+          </div>
+        </div>
+ 
+        <div class="px-item">
+          <div class="px-img"><img src="image/project (2).jpeg" alt="Special Shoe Offers"></div>
+          <div class="px-info">
+            <h3>Special Shoe Offers</h3>
+            <p>"The final task is to create a website with the specified theme".</p>
+            <button class="btn" onclick="openFrame('https://icaicaaa2024-cmyk.github.io/tugas5/')">Read More</button>
+          </div>
+        </div>
+      </div>
+    </div>
+ 
+    <button class="px-arrow px-arrow-right" id="arrowRight" onclick="slideCarousel(1)">&#8594;</button></div>
+  <div class="px-dots" id="pxDots"></div>
+</div>
+</section>
+
+<!--FOOTER-->
+<section id="footer">
+<footer class="nx-footer">
+  <div class="nx-wrap">
+
+    <div class="nx-col nx-brand">
+      <h2>Ica.<span>CO</span></h2>
+      <p>
+        Creating modern digital experiences with clean structure,
+        subtle motion, and meaningful design.
+      </p>
+    </div>
+
+    <div class="nx-col">
+      <h4>Navigation</h4>
+      <a href="#Home">Home</a>
+      <a href="#about">About</a>
+      <a href="#Service">Services</a>
+      <a href="#Portofolio">Portofolio</a>
+    </div>
+
+    <div class="nx-col">
+      <h4>Contact</h4>
+      <p>Email: icaicaaa2024@gmail.com</p>
+      <p>Phone: +62 895-2973-5315</p>
+      <p>Adress : Rekesan Randusari Tengaran</p>
+      
+
+     <div class="social">
+    <a href="https://www.instagram.com/1ca_zhrt?igsh=aTU4cTFubzgzcXl4" target="_blank">
+    <img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png">
+  </a>
+
+  
+
+  <a href="https://www.tiktok.com/@aisazaratusyt?_r=1&_t=ZS-96MyQjTYhS0" target="_blank">
+    <img src="https://cdn-icons-png.flaticon.com/512/3046/3046121.png">
+  </a>
+</div>
+  </div>
+  </div>
+
+  <div class="nx-closing">
+    <p>
+      Designed with intention — built to leave a lasting impression.
+    </p>
+  </div>
+
+  <div class="nx-bottom">
+    <p>© icaCO.Alright</p>
+  </div>
+</footer>
+</section>
+
+
+
+
+<!-- IFRAME MODAL -->
+<div id="iframeModal" class="iframe-modal">
+  <div class="iframe-modal-inner">
+    <div class="iframe-modal-header">
+      <span class="iframe-modal-title" id="modalTitle">Preview</span>
+      <button class="iframe-close-btn" onclick="closeFrame()">&times;</button>
+    </div>
+    <iframe id="projectFrame" src="" frameborder="0" allowfullscreen></iframe>
+  </div>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
+
